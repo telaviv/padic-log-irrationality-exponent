@@ -1,0 +1,25 @@
+The l-adic irrationality exponent of l-adic logarithms of rational numbers is two (Lean 4 + Mathlib)
+Copyright 2026 Shawn Krisman
+
+This project contains and adapts third-party material licensed under the Apache License,
+Version 2.0 (a copy is in LICENSE).
+
+1. Lines marked "Adapted from" or "Parts adapted from r52367950-max/rational-log-irrationality
+   (Apache-2.0)" are modified excerpts of that repository, commit
+   f8f03e21a68eada5e94390d1ea0692dba9a83b2b (directory lean-oai017/portable_project), which reuses
+   OpenAI's openai/math (OAI017) Lean code under Apache-2.0.
+   https://github.com/r52367950-max/rational-log-irrationality
+   https://github.com/openai/math
+
+2. Lines marked "Adapted from telaviv/log-ridout-theorem" or "telaviv/log-base-b-irrationality-exponent"
+   (same author, Apache-2.0) are modified excerpts of those repositories. Some of those files are in
+   turn adapted from Yin-Kai Yu's YinkaiYu/pi-ridout-theorem and YinkaiYu/pi-base-b-irrationality-exponent
+   (Apache-2.0); see the NOTICE files of those repositories.
+
+Dependencies fetched by Lake, not copied here:
+* telaviv/log-ridout-theorem, commit 72f4253e2484a63e411a939718ce722df7d3d93f (Apache-2.0), which
+  depends on telaviv/log-base-b-irrationality-exponent (Apache-2.0), which vendors
+  rational-log-irrationality and the OpenAI library (see their NOTICE files);
+* Mathlib (Apache-2.0), commit d13f23b723b8a846827a245b89c10fc7d3f11612.
+
+No endorsement by any of the above authors is implied.
